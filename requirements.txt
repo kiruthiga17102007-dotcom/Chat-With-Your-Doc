@@ -1,0 +1,10 @@
+
+gradio
+numpy
+faiss-cpu
+pypdf
+python-docx
+sentence-transformers
+transformers
+torch
+accelerate
