@@ -1,59 +1,53 @@
-
-# Chat With Your Documents
+# Chat With Your Documents 📄🤖
 
 ## Project Overview
-Chat With Your Documents is an AI-powered application that allows users to upload PDF and DOCX documents and ask questions about their content.
+Chat With Your Documents is a Retrieval-Augmented Generation (RAG) application that allows users to upload documents and ask questions based on their content.
 
-It uses Retrieval-Augmented Generation (RAG) to retrieve relevant information and generate answers.
+The application retrieves relevant information from uploaded documents and uses a Large Language Model (LLM) to generate answers.
+
+## Features
+- Upload PDF and DOCX documents.
+- Extract and process document text.
+- Split text into smaller chunks.
+- Generate embeddings using Sentence Transformers.
+- Store and retrieve vectors using FAISS.
+- Generate context-based answers using Qwen LLM.
+- Interactive interface built with Gradio.
 
 ## Technologies Used
 - Python
-- Gradio
 - Sentence Transformers
 - FAISS
-- Qwen2.5-0.5B-Instruct
 - Hugging Face Transformers
+- Qwen2.5-0.5B-Instruct
+- Gradio
 - PyPDF
 - Python-docx
 
-## Project Workflow
-1. Upload a PDF or DOCX document.
-2. Extract text from the document.
-3. Split the text into smaller chunks.
-4. Generate embeddings using Sentence Transformers.
-5. Store embeddings in FAISS.
-6. Retrieve relevant chunks based on user questions.
-7. Generate answers using the Qwen language model.
-8. Display answers through Gradio.
+## RAG Workflow
+Document Upload → Text Extraction → Chunking → Embeddings → FAISS Vector Search → Context Retrieval → Qwen LLM → Answer
 
-## Installation
+## Project Structure
+- `app.py` – Main application
+- `requirements.txt` – Project dependencies
+- `.gitignore` – Excludes private and temporary files
 
-Install the required libraries:
+## How to Run Locally
 
-```bash
-pip install -r requirements.txt
-```
+1. Clone the repository.
+2. Install the dependencies:
 
-## Run the Application
+   `pip install -r requirements.txt`
 
-```bash
-python app.py
-```
+3. Run the application:
 
-## Features
-- PDF and DOCX document support
-- Automatic text extraction
-- Text chunking
-- Semantic similarity search
-- AI-powered question answering
-- Interactive Gradio interface
+   `python app.py`
 
-## Model Information
-- Embedding Model: sentence-transformers/all-MiniLM-L6-v2
-- Language Model: Qwen/Qwen2.5-0.5B-Instruct
+## Demo
+A temporary Gradio demo link was generated for testing. It may expire and is not permanent hosting.
 
-## Privacy
-Documents are processed locally by the application. Do not upload confidential documents to public hosting services.
+## Learning Outcomes
+Through this project, I gained practical experience in document processing, embeddings, semantic search, vector databases, and Retrieval-Augmented Generation.
 
-## Project Type
-Internship Module 04 – RAG, Embeddings & Vector Databases.
+## Internship
+Developed as part of Module 04 – RAG, Embeddings & Vector Databases, under the Generative AI Internship at Codomax Digital Solutions.
